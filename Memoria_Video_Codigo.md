@@ -265,7 +265,7 @@ El sistema fue implementado sobre una placa *STM32 Nucleo-F103RB*. En la Figura 
 <div align="center">
 <p><em><img width="225" height="225" alt="buzzer" src="https://i.ibb.co/zTvW2db3/Whats-App-Image-2026-12-11-at-16-06-17.jpg" />
 </em></p>
-<p><em>Figura 2.7: Buzzer para señales sonoras de alerta.</em></p>
+<p><em>Cables y conexiones en protoboard. </em></p>
 </div>
 
 
